@@ -37,7 +37,7 @@ I obtained my Ph.D. from the [University of Southern California](https://www.usc
 ## Dynamics at Wake Forest
 
 ::: {.activity-card}
-[**Annual Minicourse and Workshop on Smooth Dynamical Systems at Wake Forest University**](https://sites.google.com/wfu.edu/jan-2026-dynamics-workshop-wfu/)
+[**Annual Minicourse and Workshop on Smooth Dynamical Systems at Wake Forest University**](https://sites.google.com/wfu.edu/jan-2027-dynamics-workshop-wfu/)
 
 An annual minicourse and workshop on smooth dynamical systems and related topics.
 :::
